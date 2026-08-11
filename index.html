@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cổng Báo Cáo & Quản Lý Ảnh iQC</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --success: #16a34a;
+            --success-hover: #15803d;
+            --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-sub: #475569;
+            --border-color: #e2e8f0;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            width: 100%;
+            max-width: 650px;
+            background: var(--card-bg);
+            padding: 35px 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            box-sizing: border-box;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .icon-box {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: var(--primary);
+            font-size: 24px;
+            margin: 0 0 8px 0;
+            font-weight: 700;
+        }
+        .subtitle {
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        /* Phần mô tả 6 ảnh */
+        .iqc-guide {
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 25px;
+        }
+        .iqc-guide h3 {
+            font-size: 15px;
+            color: var(--text-main);
+            margin: 0 0 12px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .iqc-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+        @media (max-width: 480px) {
+            .iqc-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .iqc-item {
+            background: #ffffff;
+            padding: 10px 12px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+            font-size: 13px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        }
+        .iqc-item strong {
+            color: var(--primary);
+            display: block;
+            margin-bottom: 2px;
+        }
+        .iqc-item span {
+            color: var(--text-sub);
+            font-size: 12px;
+        }
+
+        /* Nút bấm hành động */
+        .action-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-decoration: none;
+            padding: 14px 20px;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 10px;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-1px);
+        }
+        .btn-success {
+            background-color: var(--success);
+            color: white;
+        }
+        .btn-success:hover {
+            background-color: var(--success-hover);
+            transform: translateY(-1px);
+        }
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .footer-note {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 12px;
+            color: #94a3b8;
+            border-top: 1px solid var(--border-color);
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="icon-box">📸</div>
+        <h2>CỔNG QUẢN LÝ ẢNH IQC</h2>
+        <div class="subtitle">Hệ thống tiếp nhận, bổ sung và kiểm tra hình ảnh hiện trường sau triển khai kỹ thuật.</div>
+    </div>
+
+    <!-- PHẦN MÔ TẢ 6 ẢNH iQC -->
+    <div class="iqc-guide">
+        <h3>📋 Tiêu chuẩn 06 ảnh iQC bắt buộc:</h3>
+        <div class="iqc-grid">
+            <div class="iqc-item">
+                <strong>Ảnh 1: Bên ngoài tập điểm</strong>
+                <span>Nhìn thấy tên tập điểm, đủ cáp thuê bao.</span>
+            </div>
+            <div class="iqc-item">
+                <strong>Ảnh 2: Cáp trong tập điểm</strong>
+                <span>Dây thuê bao đi trong tập điểm, cố định chắc chắn.</span>
+            </div>
+            <div class="iqc-item">
+                <strong>Ảnh 3: FC tại tập điểm</strong>
+                <span>Thấy SHĐ trên sticker, FC cắm đúng port.</span>
+            </div>
+            <div class="iqc-item">
+                <strong>Ảnh 4: Mặt trước nhà khách</strong>
+                <span>Chụp tổng quan chính diện bao quát mặt tiền.</span>
+            </div>
+            <div class="iqc-item">
+                <strong>Ảnh 5: Vị trí đặt modem</strong>
+                <span>Thấy rõ tem modem ghi SHĐ và vị trí lắp.</span>
+            </div>
+            <div class="iqc-item">
+                <strong>Ảnh 6: Đi dây vào modem</strong>
+                <span>Đường dây thẩm mỹ, đúng kỹ thuật vào nhà.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- KHU VỰC NÚT BẤM -->
+    <div class="action-group">
+        <!-- Nút 1: Mở Biểu Mẫu Úp Ảnh -->
+        <a href="https://forms.gle/cv9v4uRAnkSKCe138" target="_blank" class="btn btn-primary">
+            <span>📝</span> Mở Biểu Mẫu Úp Lại Ảnh IQC
+        </a>
+
+        <!-- Nút 2: Xem lại thư mục Google Drive (Sau khi bạn cập nhật lại link chuẩn không bị lỗi 404) -->
+        <a href="https://drive.google.com/drive/folders/1UjLNwrKOKLMftRq9eGlfzb6wJHDPZnvIVb1vCS2BJEVuEVp_I0J5ZpXxlRnSuMQTxNtt3Jbj?usp=sharing" target="_blank" class="btn btn-success">
+            <span>🖼️</span> Xem Lại Thư Mục Ảnh Đã Úp (Google Drive)
+        </a>
+    </div>
+
+    <div class="footer-note">
+        Dữ liệu hình ảnh được đồng bộ tự động theo thời gian thực.
+    </div>
+</div>
+
+</body>
+</html>
